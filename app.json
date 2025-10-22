@@ -1,0 +1,34 @@
+{
+  "name": "String Analyzer Service",
+  "description": "A RESTful API service that analyzes strings and stores their computed properties",
+  "keywords": ["python", "fastapi", "rest-api", "string-analyzer"],
+  "website": "https://github.com/yourusername/hngi-s2",
+  "repository": "https://github.com/yourusername/hngi-s2",
+  "success_url": "/docs",
+  "env": {
+    "DATABASE_URL": {
+      "description": "PostgreSQL database URL (automatically provided by Heroku)",
+      "required": false
+    },
+    "API_TITLE": {
+      "description": "API title shown in documentation",
+      "value": "String Analyzer Service",
+      "required": false
+    },
+    "API_VERSION": {
+      "description": "API version",
+      "value": "1.0.0",
+      "required": false
+    }
+  },
+  "addons": [
+    {
+      "plan": "heroku-postgresql:essential-0"
+    }
+  ],
+  "buildpacks": [
+    {
+      "url": "heroku/python"
+    }
+  ]
+}
